@@ -21,6 +21,24 @@
     });
   });
 
+  // The tabs in the bar light up for the section on screen, and move into view on a narrow one.
+  var bar = document.querySelector('.tabs'), tabs = all('a', bar), now = 0;
+  function mark() {
+    var n = 0, end = window.pageYOffset + window.innerHeight >= document.documentElement.scrollHeight - 2;
+    each(tabs, function (t, i) {
+      if (i && (end || document.getElementById(t.getAttribute('href').slice(1)).getBoundingClientRect().top <= 140)) n = i;
+    });
+    if (n === now) return;
+    toggle(tabs[now], 'on', false);
+    toggle(tabs[n], 'on', true);
+    now = n;
+    bar.scrollLeft = n ? tabs[n].offsetLeft - tabs[0].offsetLeft : 0;
+  }
+  window.addEventListener('scroll', mark);
+  window.addEventListener('load', mark);
+  // The bar is always on screen, so its own anchor would not move the page.
+  tabs[0].onclick = function () { window.scrollTo(0, 0); return false; };
+
   // The play time in the bar and on the big tile counts, as in the app.
   var at = 101, clocks = all('.time');
   setInterval(function () {
