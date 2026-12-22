@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>metrotunes for Windows phones</title>
+<meta name="description" content="YouTube Music for Windows 10 Mobile and Windows Phone 8.1, with tiles, pivots and big type. Downloads and the full change log.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bar"><div class="wrap">
+  <a href="#windows10">windows 10</a><a href="#wp81">8.1</a><a href="#install">install</a><a href="#changes">change log</a>
+  <div class="clock time" aria-hidden="true">1:41</div>
+</div></div>
+
+<div class="wrap">
+  <h1 class="word light">metrotunes</h1>
+  <div class="open">
+    <div class="say">
+      <p class="lead light">YouTube Music for the Windows phone you never threw away.</p>
+      <p class="dim">Two apps, one for Windows 10 Mobile and one for Windows Phone 8.1. They run on the phone by themselves, keep playing with the screen off, and work without an account.</p>
+      <a class="go" href="https://github.com/royalturd/Metrotunes/releases/tag/v1.2.0" data-w10-release>Get it for Windows 10 Mobile</a>
+    </div>
+    <div class="hub">
+      <div class="col a">
+        <a class="tile big" href="#windows10" aria-label="Windows 10 Mobile app"><svg class="art" viewBox="0 0 100 100"><rect width="100" height="100" fill="#f2c9a1"/><circle cx="70" cy="30" r="11" fill="#fff3dc"/><path d="M0 70 30 38 58 72 78 50 100 74V100H0z" fill="#7a4e7e"/><path d="M0 86 40 64 100 90V100H0z" fill="#3d2a55"/></svg><span class="time" style="position:absolute;right:4px;bottom:-14px;font:900 92px/1 'Segoe WP Black','Segoe UI Black','Segoe UI',sans-serif;opacity:.7;letter-spacing:-3px" aria-hidden="true">1:41</span></a>
+        <a class="tile mid" href="https://github.com/royalturd/Metrotunes/releases/tag/v1.2.0" data-w10-release><svg class="ic" viewBox="0 0 24 24"><path d="M10.5 3h3v9h4L12 18 6.5 12h4zM4 19.5h16V22H4z"/></svg><b>download</b></a>
+        <span class="tile small flip" aria-hidden="true"><span class="face front"><svg class="art" viewBox="0 0 100 100"><rect width="100" height="100" fill="#0f5e63"/><path d="M0 40q12-14 25 0t25 0 25 0 25 0v60H0z" fill="#1c8f8a"/><path d="M0 58q12-14 25 0t25 0 25 0 25 0v42H0z" fill="#49bfa8"/><path d="M0 77q12-14 25 0t25 0 25 0 25 0v23H0z" fill="#b8ecd6"/></svg></span><span class="face back"><b style="font-size:13px;line-height:15px;left:7px;bottom:6px">low tide</b></span></span>
+      </div>
+      <div class="col b">
+        <span class="tile small flip" aria-hidden="true"><span class="face front"><svg class="art" viewBox="0 0 100 100"><rect width="100" height="100" fill="#1d2b53"/><circle cx="50" cy="56" r="26" fill="#ff9e4a"/><path d="M0 62h100v38H0z" fill="#14203f"/><path d="M30 68h40M36 75h28M42 82h16" stroke="#ff9e4a" stroke-width="3"/></svg></span><span class="face back"><b style="font-size:13px;line-height:15px;left:7px;bottom:6px">last light</b></span></span>
+        <a class="tile wide flip" href="#changes"><span class="face front"><svg class="ic" viewBox="0 0 24 24"><path d="M4 5h16v2.5H4zM4 10.7h16v2.5H4zM4 16.5h10V19H4z"/></svg><b>change log</b></span><span class="face back"><b><!--w10-version-->1.2.0<!--/w10-version--><small>is out for windows 10 mobile</small></b></span></a>
+        <span class="tile small flip" aria-hidden="true"><span class="face front"><svg class="art" viewBox="0 0 100 100"><rect width="100" height="100" fill="#5a2378"/><g fill="none" stroke-width="5"><circle cx="50" cy="50" r="38" stroke="#8d3fae"/><circle cx="50" cy="50" r="26" stroke="#d95fb0"/><circle cx="50" cy="50" r="14" stroke="#ffc1dd"/></g></svg></span><span class="face back"><b style="font-size:13px;line-height:15px;left:7px;bottom:6px">orbit room</b></span></span>
+        <a class="tile wide" href="#wp81"><img src="img/logo.png" alt="" style="width:100%;height:auto;margin-top:-10%"><b>phone 8.1</b></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="sec alt" id="windows10"><div class="wrap">
+  <h2 class="light">windows 10 mobile</h2>
+  <p class="under">The full app. Built for the Lumia 950, needs version 1703 (build 15063) or newer.</p>
+  <div class="show">
+    <div class="phone"><img id="shot10" src="img/play.png" width="400" height="711" alt="Mockup of the home screen"></div>
+    <div class="beside">
+      <div class="pivot" data-phone="shot10">
+        <button class="on" aria-pressed="true" data-show="a1" data-img="play">play</button><button aria-pressed="false" data-show="a2" data-img="player">lyrics</button><button aria-pressed="false" data-show="a3" data-img="local">local music</button><button aria-pressed="false" data-show="a4" data-img="audioinfo">sound</button>
+      </div>
+      <div class="pane" id="a1"><p>Home is a wall of tiles. Tap play me for a mix, or pick up a song you played earlier. The big number is how far into the song you are, and tapping it opens the player.</p></div>
+      <div class="pane hide" id="a2"><p>Lyrics follow the song on the player. Leave the phone alone for a while and a screensaver takes over, with drifting titles and slivers of cover art on black.</p></div>
+      <div class="pane hide" id="a3"><p>Music on the phone and the SD card gets its own section, sorted by song, artist, album and folder. Missing covers and titles are looked up for you.</p></div>
+      <div class="pane hide" id="a4"><p>Songs run into each other without a gap, or blend with a crossfade of up to 12 seconds. The audio info page shows what the phone does to the sound on its way to your headphones.</p></div>
+      <ul class="facts">
+        <li><span>Version</span><!--w10-version-->1.2.0<!--/w10-version-->, <!--w10-date-->21 December 2026<!--/w10-date--></li>
+        <li><span>Size</span><!--w10-size-->1.1 MB, plus 3.9 MB of Microsoft files<!--/w10-size--></li>
+        <li><span>Account</span>Optional, for liked songs and playlists</li>
+      </ul>
+      <a class="go" href="https://github.com/royalturd/Metrotunes/releases/tag/v1.2.0" data-w10-release>Download <!--w10-version-->1.2.0<!--/w10-version--></a><a class="go line" href="https://github.com/royalturd/Metrotunes">Source code</a>
+    </div>
+  </div>
+</div></div>
+
+<div class="sec" id="wp81"><div class="wrap">
+  <h2 class="light">windows phone 8.1</h2>
+  <p class="under">The same idea, written again for phones that never got Windows 10.<!--wp81-intro--> It already plays on a Lumia 930, and isn't released yet.<!--/wp81-intro--></p>
+  <div class="show">
+    <div class="phone"><img id="shot81" src="img/mixes.png" width="400" height="711" alt="Mockup of the mixes screen"></div>
+    <div class="beside">
+      <div class="pivot" data-phone="shot81">
+        <button class="on" aria-pressed="true" data-show="b1" data-img="mixes">mixes</button><button aria-pressed="false" data-show="b2" data-img="search">search</button><button aria-pressed="false" data-show="b3" data-img="queue">queue</button><button aria-pressed="false" data-show="b4" data-img="settings">settings</button>
+      </div>
+      <div class="pane" id="b1"><p>Mixes from YouTube Music, in shelves you scroll through. Tap one and it starts.</p></div>
+      <div class="pane hide" id="b2"><p>Search for a song and tap it. The other results line up behind it.</p></div>
+      <div class="pane hide" id="b3"><p>See what comes next and tap any song to jump to it. The next song is fetched before the current one ends.</p></div>
+      <div class="pane hide" id="b4"><p>Choose the audio quality for Wi-Fi and for mobile data, set the screensaver, and sign in by scanning a code with another phone.</p></div>
+      <ul class="facts">
+        <li><!--wp81-fact--><span>Status</span>In development<!--/wp81-fact--></li>
+        <li><span>Tested on</span>Lumia 930</li>
+        <li><span>Memory</span>Plays in the background within 25 MB</li>
+      </ul>
+      <!--wp81-button--><span class="soon">Not released yet</span><!--/wp81-button-->
+    </div>
+  </div>
+</div></div>
+
+<div class="sec alt" id="install"><div class="wrap">
+  <h2 class="light">install</h2>
+  <p class="under">For Windows 10 Mobile. You need the phone, a USB cable and a PC.</p>
+  <ol class="steps">
+    <li><strong class="light">1</strong>Download every file from the <a href="https://github.com/royalturd/Metrotunes/releases/tag/v1.2.0" data-w10-release>release page</a>: the app, the certificate and the three Microsoft files.</li>
+    <li><strong class="light">2</strong>On the phone, open Settings, Update &amp; security, For developers. Turn on Developer mode and Device Portal.</li>
+    <li><strong class="light">3</strong>Open the certificate, <code><!--w10-cert-->MetroTunes_1.2.0.0_ARM.cer<!--/w10-cert--></code>, on the phone to install it.</li>
+    <li><strong class="light">4</strong>Connect the phone by USB and open <code>http://127.0.0.1:10080</code> on the PC.</li>
+    <li><strong class="light">5</strong>Under Apps, choose <code><!--w10-app-->MetroTunes_1.2.0.0_ARM.appx<!--/w10-app--></code>, add the three Microsoft files as dependencies, and install.</li>
+  </ol>
+  <p class="dim" style="max-width:700px">Updating keeps your settings. Signing in is optional and needs your own Google client, a free setup described in the <a href="https://github.com/royalturd/Metrotunes#sign-in-optional">readme</a>.</p>
+</div></div>
+
+<div class="sec" id="changes"><div class="wrap">
+  <h2 class="light">change log</h2>
+  <div class="pivot" style="margin-top:22px"><button class="on" aria-pressed="true" data-show="log10">windows 10 mobile</button><button aria-pressed="false" data-show="log81">windows phone 8.1</button></div>
+
+  <div id="log10">
+<!--w10-log-->
+<p class="intro"><a href="https://github.com/royalturd/Metrotunes/blob/main/CHANGELOG.md">Read it on GitHub</a></p>
+<!--/w10-log-->
+  </div>
+
+  <div id="log81" class="hide">
+<!--wp81-log-->
+    <div class="rel"><div class="ver"><h3 class="light">0.2.0</h3><p class="dim">Test build, not released</p></div><div class="what">
+      <h4>Added</h4><ul>
+        <li><b>Home page.</b> <span>Tiles, recently played, and mixes from YouTube Music.</span></li>
+        <li><b>Lyrics.</b> <span>They follow the song, with the line being sung big and bold.</span></li>
+        <li><b>Music on the phone.</b> <span>Plays your own files and shows the covers inside them.</span></li>
+        <li><b>Sign-in.</b> <span>A QR code for liked songs, playlists and thumbs up and down.</span></li>
+        <li><b>Screensaver.</b> <span>With or without synced lyrics.</span></li>
+        <li><b>Audio quality.</b> <span>Set separately for Wi-Fi and mobile data.</span></li></ul>
+      <h4>Changed</h4><ul>
+        <li><span>The next song is looked up before the current one ends, so it follows sooner.</span></li>
+        <li><span>The phone's clock and signal bar hide while the app is open.</span></li></ul>
+    </div></div>
+    <div class="rel"><div class="ver"><h3 class="light">0.1.0</h3><p class="dim">Test build, not released</p></div><div class="what">
+      <h4>The first version</h4><ul>
+        <li><span>Search for songs, with the results as the queue.</span></li>
+        <li><span>Plays in the background and with the screen off.</span></li>
+        <li><span>Shuffle, repeat, and moving through the song.</span></li></ul>
+    </div></div>
+<!--/wp81-log-->
+  </div>
+</div></div>
+
+<div class="sec alt" style="padding:0"><div class="wrap foot">
+  <p><a href="https://github.com/royalturd/Metrotunes">GitHub</a><a href="https://github.com/royalturd/Metrotunes/issues">Report a problem</a></p>
+  <p style="margin-top:14px">Not affiliated with Google, YouTube, Microsoft, Nokia or MixRadio. The screens on this page are mockups, and the songs, artists and covers in them are made up.</p>
+</div></div>
+<script src="site.js"></script>
+</body>
+</html>
