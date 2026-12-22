@@ -15,6 +15,7 @@
           o.setAttribute('aria-pressed', on ? 'true' : 'false');
           toggle(document.getElementById(o.getAttribute('data-show')), 'hide', !on);
         });
+        p.scrollLeft = b.offsetLeft - buttons[0].offsetLeft;   // a tab cut off by the edge slides into view
         var shot = p.getAttribute('data-phone');
         if (shot) { var i = document.getElementById(shot); i.src = 'img/' + b.getAttribute('data-img') + '.png'; i.alt = 'Mockup of the ' + b.innerHTML + ' screen'; }
       };

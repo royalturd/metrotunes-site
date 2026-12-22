@@ -50,6 +50,8 @@ a:focus, button:focus { outline: 2px solid #fff; outline-offset: 3px; }
 .flip .back { transform: translateY(100%); background: #ff2e80; }
 .flip.on .front { transform: translateY(-100%); } .flip.on .back { transform: none; }
 
+.big .time { position: absolute; right: 4px; bottom: -.15em; font: 900 92px/1 "Segoe WP Black", "Segoe UI Black", "Segoe UI", sans-serif; opacity: .7; letter-spacing: -.033em; }
+
 /* sections */
 .sec { padding: 78px 0 84px; }
 .sec.alt { background: #161616; }
@@ -95,26 +97,47 @@ code { font-family: Consolas, "Courier New", monospace; font-size: .92em; backgr
 
 .foot { padding: 40px 0 60px; color: #a6a6a6; font-size: 15px; } .foot a { color: #fff; margin-right: 22px; }
 
+/* laptops and tablets */
 @media (max-width: 1100px) {
   .clock { display: none; }
   .word { font-size: 150px; letter-spacing: -6px; }
+  .open .say { padding-right: 30px; }
+}
+@media (max-width: 900px) {
+  .tabs { margin-right: -24px; }
+  .ver a, .foot a { display: inline-block; padding: 10px 0; }
   .open { display: block; } .open .say { padding: 0 0 40px; }
+  .phone { width: 264px; padding: 28px 10px 34px; } .phone img { width: 244px; height: 434px; }
+  .beside { padding-left: 36px; } .pivot button { font-size: 32px; margin-right: 18px; }
+  .pane p { font-size: 19px; } .ver { width: 190px; } .ver h3 { font-size: 56px; }
 }
-@media (max-width: 820px) {
-  .show, .rel { display: block; } .beside { padding: 34px 0 0; } .phone { margin: 0 auto; }
-  .ver { width: auto; margin-bottom: 22px; }
+/* from here the title and the tile wall grow and shrink with the screen */
+@media (max-width: 740px) {
+  .word { font-size: 20.4vw; letter-spacing: -.038em; margin-left: -.05em; }
 }
-@media (max-width: 560px) {
+@media (max-width: 640px) {
   .wrap { padding: 0 19px; }
   .tabs a { font-size: 26px; margin-right: 18px; }
-  .word { font-size: 80px; letter-spacing: -3px; margin-left: -5px; } .open { padding: 20px 0 50px; }
-  .say .lead { font-size: 26px; }
-  .hub { width: 352px; margin-right: -19px; }
-  .big { width: 178px; height: 178px; } .mid { width: 132px; height: 132px; } .wide { width: 152px; height: 132px; } .small { width: 64px; height: 64px; }
-  .col.a .mid { margin-left: 46px; } .col.a .small { margin-left: 114px; }
-  .tile b { font-size: 16px; line-height: 19px; left: 9px; } .tile b small { font-size: 12px; line-height: 16px; } .tile svg.ic { width: 52px; height: 52px; margin: -38px 0 0 -26px; }
+  .tabs, .pivot { margin-right: -19px; }
+  .open { padding: 20px 0 50px; } .say .lead { font-size: 26px; }
+  .hub { width: calc(100vw - 27px); margin-right: -19px; }
+  .big { width: calc(50vw - 17px); height: calc(50vw - 17px); } .big .time { font-size: 17.5vw; }
+  .mid { width: calc(37vw - 12px); height: calc(37vw - 12px); }
+  .wide { width: calc(50vw - 31px); height: calc(37vw - 12px); }
+  .small { width: calc(17vw - 2px); height: calc(17vw - 2px); }
+  .col.a .mid { margin-left: calc(13vw - 5px); } .col.a .small { margin-left: calc(33vw - 15px); }
+  .tile b { font-size: 16px; line-height: 19px; left: 9px; right: 4px; bottom: 7px; } .tile b small { font-size: 12px; line-height: 15px; }
+  .tile svg.ic { width: 13vw; height: 13vw; margin: -9.5vw 0 0 -6.5vw; }
   .sec { padding: 52px 0; } .sec h2 { font-size: 48px; letter-spacing: -1px; margin-left: -2px; } .sec .under { font-size: 20px; }
-  .phone { width: 300px; } .phone img { width: 276px; height: 491px; } .pivot button { font-size: 32px; }
-  .facts li { padding-left: 96px; } .facts span { width: 96px; margin-left: -96px; } .pane p { font-size: 18px; } .steps li { padding-left: 52px; }
+  .show, .rel { display: block; } .beside { padding: 34px 0 0; }
+  .phone { width: 300px; max-width: 100%; padding: 34px 12px 40px; margin: 0 auto; } .phone img { width: 100%; height: auto; }
+  .pane p { font-size: 18px; min-height: 108px; }
+  .facts li { padding-left: 96px; } .facts span { width: 96px; margin-left: -96px; }
+  .go, .soon { font-size: 18px; padding: 12px 18px 14px; } .go { margin: 20px 10px 0 0; }
+  .steps li { padding-left: 52px; font-size: 18px; }
+  .ver { width: auto; margin-bottom: 22px; } .what .intro { font-size: 19px; }
+}
+@media (max-width: 350px) {
+  .sec h2 { font-size: 42px; } .tile b { font-size: 14px; line-height: 17px; } .pivot button { font-size: 29px; margin-right: 15px; }
 }
 @media (prefers-reduced-motion: reduce) { .tile, .flip .face, .tabs a { transition: none; } }
