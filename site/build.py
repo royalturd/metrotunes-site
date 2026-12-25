@@ -185,6 +185,6 @@ if __name__ == '__main__':
     os.makedirs(out, exist_ok=True)
     with open(os.path.join(out, 'index.html'), 'w', encoding='utf-8', newline='\n') as f:
         f.write(page)
-    for f in ('style.css', 'site.js'):
+    for f in ('style.css', 'site.js', 'privacy.html'):
         shutil.copy(os.path.join(HERE, f), out)
     shutil.copytree(os.path.join(HERE, 'img'), os.path.join(out, 'img'), dirs_exist_ok=True)
