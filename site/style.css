@@ -72,6 +72,10 @@ a:focus, button:focus { outline: 2px solid #fff; outline-offset: 3px; }
 .go { display: inline-block; background: #ff2e80; color: #fff; text-decoration: none; font-weight: 600; font-size: 19px; padding: 13px 22px 15px; margin: 28px 14px 0 0; }
 .go:hover { background: #ff4a91; } .go:active { transform: scale(.97); }
 .go.line { background: none; box-shadow: inset 0 0 0 2px #fff; } .go.line:hover { background: #fff; color: #000; }
+.store { display: table; margin-top: 18px; padding: 10px 22px 11px 14px; background: #000; color: #fff; text-decoration: none; box-shadow: inset 0 0 0 2px #6b6b6b; }
+.store:hover { box-shadow: inset 0 0 0 2px #fff; } .store:active { transform: scale(.97); }
+.store img, .store span { display: inline-block; vertical-align: middle; } .store img { margin-right: 14px; }
+.store span { font-weight: 600; font-size: 21px; line-height: 24px; } .store small { display: block; font-weight: 400; font-size: 14px; line-height: 18px; color: #c4c4c4; }
 .soon { display: inline-block; font-weight: 600; font-size: 19px; box-shadow: inset 0 0 0 2px #ff2e80; padding: 13px 22px 15px; margin-top: 28px; }
 
 /* install */
